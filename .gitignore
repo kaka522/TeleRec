@@ -1,0 +1,15 @@
+# objects/build outputs
+*.obj
+*.res
+*.log
+*.lib
+*.exp
+debug.log
+
+# editor
+.vs/
+.vscode/
+*.user
+
+# local state
+trec.ini
